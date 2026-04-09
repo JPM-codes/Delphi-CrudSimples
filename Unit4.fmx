@@ -1,0 +1,20 @@
+object Form4: TForm4
+  Left = 0
+  Top = 0
+  Caption = 'Form4'
+  ClientHeight = 480
+  ClientWidth = 640
+  FormFactor.Width = 320
+  FormFactor.Height = 480
+  FormFactor.Devices = [Desktop]
+  OnShow = FormShow
+  DesignerMasterStyle = 0
+  object QDados: TFDQuery
+    Left = 408
+    Top = 216
+  end
+  object FDConn: TFDConnection
+    Left = 312
+    Top = 224
+  end
+end
